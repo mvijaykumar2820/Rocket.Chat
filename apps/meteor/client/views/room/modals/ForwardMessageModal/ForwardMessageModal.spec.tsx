@@ -32,7 +32,7 @@ it('should preview the user name and avatar when the message has no custom alias
 	render(
 		<AvatarUrlContext.Provider
 			value={{
-				getUserPathAvatar: (arg) => `/avatar/${typeof arg === 'string' ? arg : (arg.username ?? arg.userId)}`,
+				getUserPathAvatar: (arg) => `/avatar/${typeof arg === 'string' ? arg : 'unexpected'}`,
 				getRoomPathAvatar: () => '',
 				getContactPathAvatar: () => '',
 			}}
